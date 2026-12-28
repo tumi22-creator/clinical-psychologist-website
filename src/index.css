@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #faf9f6;
+  color: #34443d;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+
+@layer components {
+  .nav-link {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: #657268;
+    transition: color 150ms ease-in-out;
+  }
+
+  .nav-link:hover {
+    color: #35463d;
+  }
+
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    color: #8a9a8c;
+  }
+
+  .section-heading {
+    margin-top: 1rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.25rem;
+    line-height: 1.25;
+    color: #35463d;
+  }
+
+  .form-label {
+    margin-bottom: 0.5rem;
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #526257;
+  }
+
+  .form-input {
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid #e3e6df;
+    background: #faf9f6;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    color: #35463d;
+    outline: none;
+    transition: border-color 150ms ease-in-out, box-shadow 150ms ease-in-out;
+  }
+
+  .form-input::placeholder {
+    color: #a0aaa1;
+  }
+
+  .form-input:focus {
+    border-color: #819485;
+    box-shadow: 0 0 0 2px rgba(129, 148, 133, 0.2);
+  }
+
+  @media (min-width: 48rem) {
+    .section-heading {
+      font-size: 3rem;
+    }
+  }
+}
